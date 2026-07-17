@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi 👋, I'm Ibrahim Elsharqawy
 
-<!--
-**ibrahimelsharqawy/ibrahimelsharqawy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+🎓 Computer Engineering Student at Kafrelsheikh University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☁️ Currently learning AWS Cloud & DevOps
+
+🐧 Passionate about Linux, Networking, and Docker
+
+🚀 Building real-world projects and continuously improving my technical skills.
+
+---
+
+## 🛠️ Tech Stack
+
+- Linux
+- AWS
+- Docker
+- Git & GitHub
+- Networking
+- Bash
+- Python
+- C++
+- PHP
+- TypeScript
+- MySQL
+
+---
+
+## 🚀 Featured Projects
+
+- ⚽ Sports Booking Platform
+- 🏆 Fantasy Premier League Desktop App
+- ☀️ Solar Powered Vehicle
+- 🏠 Smart Room Automation
+- 💻 Operating System Simulation
+- 📈 Stock Market Prediction using Neural Networks
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/ibrahim-elsharqawy
+- Email: room51035@gmail.com
